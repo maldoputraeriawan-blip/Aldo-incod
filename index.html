@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BELAJAR INFORMATIKA - M. ALDO PUTRA ERIAWAN</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #0ea5e9;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* Header & Identitas */
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary), var(--accent));
+      color: #ffffff;
+      padding: 36px 20px 28px;
+      text-align: center;
+    }
+
+    .brand-box {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 12px 24px;
+      border-radius: 16px;
+      margin-bottom: 18px;
+    }
+
+    .brand-logo svg {
+      width: 46px;
+      height: 46px;
+      display: block;
+    }
+
+    .brand-name {
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    header h1 {
+      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+
+    .creator {
+      font-size: 0.95rem;
+      font-weight: 600;
+      opacity: 0.95;
+      background: rgba(15, 23, 42, 0.25);
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+    }
+
+    /* Navigasi Menu */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .nav-list {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      list-style: none;
+    }
+
+    .nav-list a {
+      display: inline-block;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .nav-list a:hover {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+
+    /* Konten Utama */
+    main {
+      max-width: 1100px;
+      margin: 28px auto 48px;
+      padding: 0 16px;
+      display: grid;
+      gap: 24px;
+    }
+
+    .menu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .menu-card h2 {
+      color: var(--primary-dark);
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+    }
+
+    .menu-card p {
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .menu-card ul {
+      padding-left: 20px;
+      color: var(--text);
+    }
+
+    .menu-card li {
+      margin-bottom: 6px;
+    }
+
+    .menu-media {
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #e2e8f0;
+    }
+
+    .menu-media img {
+      width: 100%;
+      height: 240px;
+      object-fit: cover;
+      display: block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 16px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+    }
+
+    @media (max-width: 780px) {
+      .menu-card {
+        grid-template-columns: 1fr;
+      }
+
+      .menu-media img {
+        height: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- Logo di atas tulisan ERIAWAN -->
+    <div class="brand-box" aria-label="Logo ERIAWAN">
+      <div class="brand-logo">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ikon Logo ERIAWAN">
+          <rect x="6" y="6" width="52" height="52" rx="14" fill="#ffffff" fill-opacity="0.2" stroke="#ffffff" stroke-width="2.5"/>
+          <path d="M22 23L13 32L22 41" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M42 23L51 32L42 41" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M35 19L29 45" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="brand-name">INFORMATIKA</div>
+    </div>
+
+    <h1>BELAJAR INFORMATIKA</h1>
+    <div class="creator">DI BUAT OLEH M. ALDO PUTRA ERIAWAN</div>
+  </header>
+
+  <nav aria-label="Menu Utama">
+    <ul class="nav-list">
+      <li><a href="#pengenalan-informatika">PENGENALAN INFORMATIKA</a></li>
+      <li><a href="#sejarah-informatika">SEJARAH INFORMATIKA</a></li>
+      <li><a href="#komponen-komponen-hardware">KOMPONEN KOMPONEN HARDWARE</a></li>
+      <li><a href="#aplikasi-software">APLIKASI SOFTWARE</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <!-- 1. PENGENALAN INFORMATIKA -->
+    <section id="pengenalan-informatika" class="menu-card">
+      <div>
+        <h2>PENGENALAN INFORMATIKA</h2>
+        <p>
+          Informatika adalah bidang ilmu yang mempelajari pengolahan informasi, pemikiran komputasional, algoritma, serta pemanfaatan sistem komputer untuk memecahkan masalah sehari-hari.
+        </p>
+        <ul>
+          <li><strong>Berpikir Komputasional:</strong> Dekomposisi, pengenalan pola, abstraksi, dan algoritma.</li>
+          <li><strong>Literasi Digital:</strong> Menggunakan teknologi secara aman, etis, dan produktif.</li>
+          <li><strong>Penerapan Luas:</strong> Pendidikan, kesehatan, bisnis, hingga kecerdasan buatan.</li>
+        </ul>
+      </div>
+      <div class="menu-media">
+        <img
+          src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRVfg9Fj-dZjde76sgmtuFAmk-jF1CFBiCIXuZWvuD4gITpUxLWN-ESbGVZX4DZgNtZcqh8lEVF0AFuKLo"
+          alt="Ilustrasi belajar informatika menggunakan laptop modern"
+        />
+      </div>
+    </section>
+
+    <!-- 2. SEJARAH INFORMATIKA -->
+    <section id="sejarah-informatika" class="menu-card">
+      <div>
+        <h2>SEJARAH INFORMATIKA</h2>
+        <p>
+          Perkembangan informatika berawal dari alat hitung mekanis menuju komputer elektronik modern yang mampu memproses data dalam kecepatan tinggi.
+        </p>
+        <ul>
+          <li><strong>Era Awal:</strong> Sempoa dan kalkulator mekanis sebagai dasar komputasi.</li>
+          <li><strong>Generasi Komputer:</strong> Dari tabung vakum, transistor, sirkuit terpadu (IC), hingga mikroprosesor.</li>
+          <li><strong>Era Jaringan &amp; Internet:</strong> Menghubungkan perangkat di seluruh dunia secara real-time.</li>
+        </ul>
+      </div>
+      <div class="menu-media">
+        <img
+          src="https://pegastore.id/media/6c4b761a28b734fe93831e3fb400ce87-komputer%20majapahit.png"
+          alt="Ilustrasi perjalanan sejarah awal komputer dan komputasi"
+        />
+      </div>
+    </section>
+
+    <!-- 3. KOMPONEN KOMPONEN HARDWARE -->
+    <section id="komponen-komponen-hardware" class="menu-card">
+      <div>
+        <h2>KOMPONEN KOMPONEN HARDWARE</h2>
+        <p>
+          Hardware (perangkat keras) adalah bagian fisik komputer yang dapat dilihat dan disentuh untuk menjalankan instruksi dan menyimpan data.
+        </p>
+        <ul>
+          <li><strong>CPU &amp; Motherboard:</strong> Otak pemroses instruksi dan papan sirkuit utama penghubung komponen.</li>
+          <li><strong>RAM &amp; Storage:</strong> Memori kerja sementara dan penyimpanan data jangka panjang (SSD/HDD).</li>
+          <li><strong>Input &amp; Output:</strong> Keyboard, mouse, monitor, dan printer untuk interaksi pengguna.</li>
+        </ul>
+      </div>
+      <div class="menu-media">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/licensed-image?q=tbn:ANd9GcR98uhFL29AHRIjg_GiJdCk6Z_vuML2d32nr8f9VMXQyX21BDuW8vnzbEov0_qAKgIuRpyVjQOsF0O_W5A"
+          alt="Komponen hardware komputer motherboard dan modul RAM"
+        />
+      </div>
+    </section>
+
+    <!-- 4. APLIKASI SOFTWARE -->
+    <section id="aplikasi-software" class="menu-card">
+      <div>
+        <h2>APLIKASI SOFTWARE</h2>
+        <p>
+          Software (perangkat lunak) adalah kumpulan program dan instruksi yang mengatur kerja hardware serta menyediakan fitur bagi pengguna.
+        </p>
+        <ul>
+          <li><strong>Sistem Operasi:</strong> Mengelola sumber daya perangkat, seperti Windows, Linux, atau Android.</li>
+          <li><strong>Aplikasi Produktivitas &amp; Desain:</strong> Pengolah kata, spreadsheet, browser, dan editor grafis.</li>
+          <li><strong>Perangkat Lunak Pengembangan:</strong> Editor kode, compiler, dan framework untuk membuat program.</li>
+        </ul>
+      </div>
+      <div class="menu-media">
+        <img
+          src="https://si.umsu.ac.id/wp-content/uploads/2025/11/5-Contoh-Perangkat-Lunak-Populer-yang-Paling-Banyak-Digunakan-Saat-Ini-750x375.jpg"
+          alt="Contoh berbagai aplikasi software populer pada perangkat digital"
+        />
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    BELAJAR INFORMATIKA • ERIAWAN • DI BUAT OLEH M. ALDO PUTRA
+  </footer>
+
+</body>
+</html>
